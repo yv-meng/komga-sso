@@ -1,0 +1,2 @@
+#!/bin/sh
+exec /usr/bin/python3 /usr/local/komga-sso/bin/gateway_server.py --app komga-sso --adapter komga
