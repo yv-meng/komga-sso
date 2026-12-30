@@ -1,0 +1,22 @@
+[Unit]
+Description=Komga Comics Hub
+After=network.target
+
+[Service]
+Type=simple
+User=komga-sso
+Group=komga-sso
+ExecStart=/usr/local/komga-sso/bin/komga-sso
+Environment=DATA_DIR=/usr/local/komga-sso/data
+MemoryMax=256M
+CPUQuota=50%
+LimitNOFILE=65536
+LimitNPROC=128
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/usr/local/komga-sso/data /usr/local/komga-sso/logs /var/api -/tmp/api
+PrivateDevices=true
+
+[Install]
+WantedBy=multi-user.target
