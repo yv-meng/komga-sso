@@ -1,0 +1,181 @@
+[zh-cn]
+name = "Komga Comics Hub"
+auth = "Awa"
+descript = "Komga Comics Hub: Komga 的 TOS 认证网关、访问审计与 webhook 事件入口；把库扫描/书籍/系列/阅读列表/收藏/阅读进度/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/komga-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[zh-hk]
+name = "Komga Comics Hub"
+auth = "Awa"
+descript = "Komga Comics Hub: Komga 的 TOS 认证网关、访问审计与 webhook 事件入口；把库扫描/书籍/系列/阅读列表/收藏/阅读进度/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/komga-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[en-us]
+name = "Komga Comics Hub"
+auth = "Awa"
+descript = "Komga Comics Hub: TOS-authenticated gateway, access audit and webhook event bridge for Komga. Normalizes scan, book, series, readlist, collection, read progress, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/komga-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[fr-fr]
+name = "Komga Comics Hub"
+auth = "Awa"
+descript = "Komga Comics Hub: TOS-authenticated gateway, access audit and webhook event bridge for Komga. Normalizes scan, book, series, readlist, collection, read progress, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/komga-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[de-de]
+name = "Komga Comics Hub"
+auth = "Awa"
+descript = "Komga Comics Hub: TOS-authenticated gateway, access audit and webhook event bridge for Komga. Normalizes scan, book, series, readlist, collection, read progress, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/komga-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[it-it]
+name = "Komga Comics Hub"
+auth = "Awa"
+descript = "Komga Comics Hub: TOS-authenticated gateway, access audit and webhook event bridge for Komga. Normalizes scan, book, series, readlist, collection, read progress, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/komga-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[es-es]
+name = "Komga Comics Hub"
+auth = "Awa"
+descript = "Komga Comics Hub: TOS-authenticated gateway, access audit and webhook event bridge for Komga. Normalizes scan, book, series, readlist, collection, read progress, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/komga-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[hu-hu]
+name = "Komga Comics Hub"
+auth = "Awa"
+descript = "Komga Comics Hub: TOS-authenticated gateway, access audit and webhook event bridge for Komga. Normalizes scan, book, series, readlist, collection, read progress, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/komga-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ja-jp]
+name = "Komga Comics Hub"
+auth = "Awa"
+descript = "Komga Comics Hub: Komga 的 TOS 认证网关、访问审计与 webhook 事件入口；把库扫描/书籍/系列/阅读列表/收藏/阅读进度/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/komga-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ko-kr]
+name = "Komga Comics Hub"
+auth = "Awa"
+descript = "Komga Comics Hub: Komga 的 TOS 认证网关、访问审计与 webhook 事件入口；把库扫描/书籍/系列/阅读列表/收藏/阅读进度/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/komga-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pl-pl]
+name = "Komga Comics Hub"
+auth = "Awa"
+descript = "Komga Comics Hub: TOS-authenticated gateway, access audit and webhook event bridge for Komga. Normalizes scan, book, series, readlist, collection, read progress, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/komga-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ru-ru]
+name = "Komga Comics Hub"
+auth = "Awa"
+descript = "Komga Comics Hub: TOS-authenticated gateway, access audit and webhook event bridge for Komga. Normalizes scan, book, series, readlist, collection, read progress, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/komga-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[tr-tr]
+name = "Komga Comics Hub"
+auth = "Awa"
+descript = "Komga Comics Hub: TOS-authenticated gateway, access audit and webhook event bridge for Komga. Normalizes scan, book, series, readlist, collection, read progress, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/komga-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pt-pt]
+name = "Komga Comics Hub"
+auth = "Awa"
+descript = "Komga Comics Hub: TOS-authenticated gateway, access audit and webhook event bridge for Komga. Normalizes scan, book, series, readlist, collection, read progress, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/komga-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[cs-cz]
+name = "Komga Comics Hub"
+auth = "Awa"
+descript = "Komga Comics Hub: TOS-authenticated gateway, access audit and webhook event bridge for Komga. Normalizes scan, book, series, readlist, collection, read progress, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/komga-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[da-dk]
+name = "Komga Comics Hub"
+auth = "Awa"
+descript = "Komga Comics Hub: TOS-authenticated gateway, access audit and webhook event bridge for Komga. Normalizes scan, book, series, readlist, collection, read progress, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/komga-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nl-nl]
+name = "Komga Comics Hub"
+auth = "Awa"
+descript = "Komga Comics Hub: TOS-authenticated gateway, access audit and webhook event bridge for Komga. Normalizes scan, book, series, readlist, collection, read progress, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/komga-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nb-no]
+name = "Komga Comics Hub"
+auth = "Awa"
+descript = "Komga Comics Hub: TOS-authenticated gateway, access audit and webhook event bridge for Komga. Normalizes scan, book, series, readlist, collection, read progress, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/komga-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[sv-se]
+name = "Komga Comics Hub"
+auth = "Awa"
+descript = "Komga Comics Hub: TOS-authenticated gateway, access audit and webhook event bridge for Komga. Normalizes scan, book, series, readlist, collection, read progress, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/komga-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[el-gr]
+name = "Komga Comics Hub"
+auth = "Awa"
+descript = "Komga Comics Hub: TOS-authenticated gateway, access audit and webhook event bridge for Komga. Normalizes scan, book, series, readlist, collection, read progress, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/komga-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ro-ro]
+name = "Komga Comics Hub"
+auth = "Awa"
+descript = "Komga Comics Hub: TOS-authenticated gateway, access audit and webhook event bridge for Komga. Normalizes scan, book, series, readlist, collection, read progress, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/komga-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[th-th]
+name = "Komga Comics Hub"
+auth = "Awa"
+descript = "Komga Comics Hub: TOS-authenticated gateway, access audit and webhook event bridge for Komga. Normalizes scan, book, series, readlist, collection, read progress, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/komga-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[vi-vn]
+name = "Komga Comics Hub"
+auth = "Awa"
+descript = "Komga Comics Hub: TOS-authenticated gateway, access audit and webhook event bridge for Komga. Normalizes scan, book, series, readlist, collection, read progress, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/komga-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[id-id]
+name = "Komga Comics Hub"
+auth = "Awa"
+descript = "Komga Comics Hub: TOS-authenticated gateway, access audit and webhook event bridge for Komga. Normalizes scan, book, series, readlist, collection, read progress, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/komga-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ar-sa]
+name = "Komga Comics Hub"
+auth = "Awa"
+descript = "Komga Comics Hub: TOS-authenticated gateway, access audit and webhook event bridge for Komga. Normalizes scan, book, series, readlist, collection, read progress, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/komga-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[he-il]
+name = "Komga Comics Hub"
+auth = "Awa"
+descript = "Komga Comics Hub: TOS-authenticated gateway, access audit and webhook event bridge for Komga. Normalizes scan, book, series, readlist, collection, read progress, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/komga-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
